@@ -1,0 +1,66 @@
+# ==============================================================================
+# RDP Shadow - Git Ignore Rules
+# ==============================================================================
+
+# Visual Studio & Windows Build Output
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VisualState.xml
+*.nupkg
+*.snupkg
+
+# Allow committed production release binaries in Releases folder
+!Windows/Releases/
+!Windows/Releases/**
+!Linux/Debian Based/Portable/**
+!Linux/Debian Based/Stable/**
+
+# Debug / Profiling Symbols (Except Release)
+*.pdb
+*.ilk
+*.idb
+
+# Inno Setup Temporary Compiler Files
+_issetup/
+*.tmp
+
+# Python & Linux Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+packaging/debian/
+
+# OS Specific & Metadata
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Temporary Test Files & Artifacts
+test_*.png
+test_*.ps1
+scratch/
+
+# Local Development & AI Agent Memory (Strictly local to master workspace)
+Development History/
+sync_development_history.py
+audio_transcripts.json
+AGENTS.md
+GEMINI.md
+.agents/
+.gemini/

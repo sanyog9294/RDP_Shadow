@@ -1,0 +1,65 @@
+name: Bug Report
+description: Report a bug, crash, or unexpected behavior in RDP Shadow.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Thank you for helping improve RDP Shadow! Please do **not** include server passwords,
+        internal IP addresses, or sensitive credentials in your bug report.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component Affected
+      options:
+        - ChromeTabStrip & Single-Window UI
+        - RDP ActiveX Connection / Embedded View
+        - Remote Desktop Shadowing (View or Interactive Control)
+        - Terminal Session Manager (WTS / quser / logoff / msg)
+        - Credential Storage & Encryption (AES-GCM / DPAPI)
+        - Windows Installer / Portable Executable
+        - Linux GTK / FreeRDP Implementation
+        - Other / Unsure
+    validations:
+      required: true
+  - type: input
+    id: os_version
+    attributes:
+      label: Operating System & Environment
+      description: Specific OS build (e.g., Windows 11 23H2 x64, Windows Server 2022, Ubuntu 24.04).
+      placeholder: "Windows 11 Enterprise 23H2 (x64)"
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: RDP Shadow Version
+      placeholder: "v1.0.0 (Release Portable or Setup)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What Happened?
+      description: Provide a clear and concise description of the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Step-by-step instructions to reproduce the problem.
+      placeholder: |
+        1. Open RDP Shadow
+        2. Click 'Add Connection' with IP '192.168.1.100'
+        3. Double-click to launch session
+        4. See error...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Error Messages
+      description: Any error messages, event log entries, or stack traces (ensure sensitive data is redacted).
+      render: shell

@@ -1,0 +1,36 @@
+name: Windows Build & Release Verification
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+# Least-privilege GITHUB_TOKEN permissions (SLSA Level 3 / OpenSSF Hardening)
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    # Pin explicit LTS runner to prevent unexpected floating image drift
+    runs-on: windows-2022
+
+    steps:
+    # Immutable commit SHA pinning for supply-chain integrity (NV-RDPS-001)
+    - name: Checkout Repository
+      uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+    - name: Setup MSBuild
+      uses: microsoft/setup-msbuild@6fb02220983fd418422fa25c52c7c58249a273ea # v2.0.0
+
+    - name: Build Solution (Release)
+      run: |
+        msbuild Windows/RDPShadow.csproj /p:Configuration=Release /t:Build /verbosity:minimal
+
+    - name: Verify Binary Output
+      run: |
+        if (Test-Path "Windows/bin/Release/RDPShadow.exe") {
+          Write-Host "Build verification passed: RDPShadow.exe exists."
+        } else {
+          Write-Error "Build output missing!"
+        }

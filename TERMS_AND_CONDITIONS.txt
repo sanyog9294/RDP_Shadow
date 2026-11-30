@@ -1,0 +1,52 @@
+------------------------------------------------------------
+      RDP SHADOW - END USER LICENSE AGREEMENT & TERMS
+------------------------------------------------------------
+Version: 1.0.0 (x64 / AMD64 Edition)
+Release: 2026
+
+PLEASE READ CAREFULLY BEFORE CONTINUING:
+
+1. ACCEPTANCE OF TERMS
+By installing, copying, or using RDP Shadow ("Software"),
+you agree to be bound by the terms of this Agreement.
+If you do not agree to these terms, do not install or use
+this Software.
+
+2. LICENSE GRANT
+RDP Shadow is provided free of charge under the MIT License
+for personal, educational, and administrative management of
+Remote Desktop Protocol (RDP) sessions on 64-bit Windows.
+
+3. AUTHORIZED USAGE & REMOTE SHADOWING
+- You agree to use Remote Shadowing and Remote Control
+  solely on systems and networks for which you possess
+  explicit administrative rights, legal authorization, and
+  consent in compliance with applicable law.
+- Unauthorized monitoring, session interception, or covert
+  surveillance without proper legal authorization and user
+  disclosure is strictly prohibited.
+- The user assumes 100% responsibility for ensuring that
+  remote control and shadowing configurations comply with
+  applicable local privacy regulations, enterprise policies,
+  and employment agreements (e.g. GDPR, ECPA, IT Act 2000).
+
+4. CREDENTIAL PROTECTION & PRIVACY
+- RDP Shadow protects saved credentials locally using
+  Windows DPAPI with application-specific cryptographic
+  entropy.
+- No telemetry, analytics, or user connection data is
+  collected, stored remotely, or transmitted over the
+  Internet. All data stays strictly on your machine.
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHORS,
+CONTRIBUTORS, OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES, REGULATORY PENALTIES, OR OTHER LIABILITY ARISING
+FROM THE USE, MISUSE, OR INABILITY TO USE THIS SOFTWARE,
+INCLUDING WITHOUT LIMITATION UNAUTHORIZED SURVEILLANCE OR
+NETWORK POLICY VIOLATIONS.
+
+------------------------------------------------------------
+Please select [I accept the agreement] to proceed.
+------------------------------------------------------------
