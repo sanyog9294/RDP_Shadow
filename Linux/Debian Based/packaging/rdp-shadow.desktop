@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=RDP Shadow
+GenericName=Remote Desktop & Shadowing Client
+Comment=Modern Tabbed FreeRDP Remote Desktop & Terminal Management
+Exec=/usr/bin/rdp-shadow %U
+Icon=rdp-shadow
+Terminal=false
+Type=Application
+Categories=Network;RemoteAccess;Utility;
+Keywords=RDP;Remote;Desktop;FreeRDP;Shadow;mstsc;Terminal;
+StartupNotify=true
+StartupWMClass=rdp-shadow
+MimeType=x-scheme-handler/rdp;

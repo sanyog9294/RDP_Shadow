@@ -1,0 +1,15 @@
+Package: rdp-shadow
+Version: 1.0.0
+Section: net
+Priority: optional
+Architecture: amd64
+Installed-Size: 360
+Depends: python3 (>= 3.8), python3-pyqt5, freerdp2-x11 | freerdp-x11 | freerdp3-x11, xdotool
+Recommends: python3-cryptography
+Maintainer: RDP Shadow Development Team <support@rdpshadow.org>
+Homepage: https://github.com/rdp-shadow/rdp-shadow
+Description: Modern Multi-Tab Remote Desktop & Terminal Management Client
+ RDP Shadow is a high-performance, single-window, multi-tabbed Remote Desktop
+ client for Linux and Windows. It embeds native FreeRDP sessions directly into
+ Chrome-style tabs with hardware acceleration, low-bandwidth optimization,
+ DPAPI-equivalent AES-256 encrypted storage, and GPO password bypass assist.

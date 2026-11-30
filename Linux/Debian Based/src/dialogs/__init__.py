@@ -1,0 +1,1 @@
+# RDP Shadow dialogs package

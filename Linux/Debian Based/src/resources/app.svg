@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A73E8"/>
+      <stop offset="100%" stop-color="#0D47A1"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#202227"/>
+      <stop offset="100%" stop-color="#121316"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Base Rounded Container -->
+  <rect x="16" y="16" width="224" height="224" rx="44" fill="url(#bgGrad)" filter="url(#shadow)"/>
+
+  <!-- Computer Monitor Outer -->
+  <rect x="42" y="48" width="172" height="114" rx="10" fill="#2B2D33" stroke="#484C56" stroke-width="3"/>
+  <!-- Display Screen -->
+  <rect x="48" y="54" width="160" height="102" rx="6" fill="url(#screenGrad)"/>
+
+  <!-- Remote Session Tabs Illusion -->
+  <rect x="52" y="58" width="46" height="12" rx="3" fill="#1A73E8"/>
+  <rect x="102" y="58" width="46" height="12" rx="3" fill="#32363F"/>
+  <line x1="48" y1="72" x2="208" y2="72" stroke="#32363F" stroke-width="1.5"/>
+
+  <!-- RDP Network Pulse Icon -->
+  <circle cx="128" cy="112" r="22" fill="#1A73E8" opacity="0.2"/>
+  <circle cx="128" cy="112" r="14" fill="#1A73E8" opacity="0.4"/>
+  <path d="M128 98 L128 126 M114 112 L142 112" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M118 102 L138 122 M138 102 L118 122" stroke="#64B5F6" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Monitor Stand -->
+  <path d="M116 162 L140 162 L146 186 L110 186 Z" fill="#2B2D33" stroke="#484C56" stroke-width="2"/>
+  <rect x="94" y="186" width="68" height="10" rx="5" fill="#373C46" stroke="#484C56" stroke-width="2"/>
+
+  <!-- Shadow / Remote Access Badge -->
+  <circle cx="196" cy="196" r="24" fill="#00E676" stroke="#121316" stroke-width="4" filter="url(#shadow)"/>
+  <path d="M188 196 L194 202 L206 190" stroke="#121316" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
